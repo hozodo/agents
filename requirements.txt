@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain_chroma
+chromadb
+pypdf 
+python-docx 
+PyMuPDF
+faiss-cpu
+fastapi
