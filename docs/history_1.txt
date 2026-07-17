@@ -1,0 +1,63 @@
+Revenue Integrity – Key Achievements and Impact for 2026
+
+Revenue Protection and Leak Prevention
+
+The Revenue Integrity team established Fare Integrity controls to identify and take action against unauthorized rebooking of passengers into higher cabins without appropriate fare uplift. These controls enhanced revenue protection and reduced fare leakage.
+
+Controls were strengthened for Group Deposit (EMD) misuse through system validation enabled by Revenue Integrity (RI) and EMD integration. This eliminated manual overrides and improved compliance.
+
+A real-time duplicate ticket detection process was introduced, preventing agents from issuing and partially utilizing duplicate tickets on the same Passenger Name Record (PNR). This reduced revenue leakage and improved ticket integrity.
+
+Paid Upgrade violation monitoring was implemented in collaboration with Global Sales. Daily reporting mechanisms were established to ensure compliance with paid upgrade policies across the network.
+
+Origin-Destination (OD) violation detection processes were developed for interline partners including Hahn Air and Qantas. Automated notifications and debit recovery mechanisms were introduced to support revenue recovery and policy enforcement.
+
+Disruption Management and Inventory Optimization
+
+The Revenue Integrity team successfully supported multiple operational disruption events using automated controls.
+
+During Flydubai (FZ) operational disruptions, automated cancellation processes were deployed to remove incomplete itineraries, including bookings containing UN sectors.
+
+During IKA and TLV sector cancellations, system-wide automated clean-up processes were executed to remove invalid inventory holdings.
+
+During the Iran conflict in June 2025, proactive cancellation of incomplete itineraries was implemented to protect inventory and improve network availability.
+
+During the regional disruption in March and April 2026, rapid deployment of one-hour Revenue Integrity time limits enabled the release of blocked inventory back into saleable stock.
+
+Automation was developed to clear inactive and hanging Origin-Destination bookings during disruption events. This resulted in the release of more than 50,000 seats that would otherwise have been lost as no-shows, significantly improving seat availability for genuine customer demand.
+
+Process Automation and Efficiency Improvements
+
+Origin-Destination violation automation was implemented using EDIFACT trace parsing technology. This eliminated manual analysis efforts across large datasets and improved operational efficiency.
+
+Automation of complex trace analysis delivered approximately one Full-Time Equivalent (FTE) productivity saving.
+
+Additional system-based validations were introduced, reducing dependency on manual monitoring and increasing process reliability.
+
+Strategic Contributions
+
+As part of the Modern Airline Retailing initiative, the Revenue Integrity team delivered 17 Request for Information (RFI) line items focused on integrity, assurance, and control capabilities.
+
+The delivered requirements covered shopping processes, offer and order creation workflows, and the delivery and accounting lifecycle.
+
+Cross-Functional Collaboration
+
+Revenue Integrity worked closely with Market Operations through the Best Practice Group, Global Sales, Inventory and Reservations teams, and Revenue Operations and Profit and Loss (P&L) teams to deliver strategic and operational improvements.
+
+People and Recognition
+
+Geethu Vishnu was promoted to Inventory Analyst in July 2025, reflecting strong career progression within the team.
+
+Arsheeda transitioned to Revenue Operations as part of a rotation program in January 2026.
+
+New team members joined the organization, including Chithra Nair, formerly of Dnata, and Mohamed Aftab Shameem, formerly of DG Sharaf.
+
+The team received a Silver Najm award for outstanding delivery of the Revenue Integrity system upgrade and ticket integrity enhancements. The initiative generated annualized savings of AED 48 million within the first nine months of implementation.
+
+Upcoming Priorities
+
+PNR Feed Integration is planned to enable seamless real-time data flow into the Revenue Integrity system. The initiative aims to eliminate system outages and reduce latency.
+
+Agentic AI capabilities for Revenue Integrity are being explored to support intelligent query handling across the network, accelerate decision-making, and improve anomaly detection.
+
+An outsourcing strategy covering RFI and RFT activities is being pursued jointly with P&L, Pricing Distribution, Groups, SkyCargo, and Revenue Integrity teams. The objective is to identify and select a strategic partner for Revenue Integrity support services.

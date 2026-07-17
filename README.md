@@ -18,14 +18,12 @@ ollama run phi4-mini
 
  ollama --version
 
-ollama run phi4-mini
 ollama pull phi4-mini
 ollama pull nomic-embed-text
 ollama pull mistral
 ollama pull llama3.2
 ollama pull gemma3
 ollama pull qwen2.5
-ollama pull nomic-embed-text
 
 streamlt run app.py
 
@@ -200,7 +198,7 @@ rmdir /s /q chroma_db
 Remove-Item -Recurse -Force chroma_db
 
 
-uvicorn backend:app --reload
+uvicorn backend_v2:app --reload
 
 
 https://www.kaggle.com/datasets/sircausticmail/all-minilm-l6-v2zip?resource=download

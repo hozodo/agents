@@ -4,6 +4,14 @@ import logo from "./assets/logo.png";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
+function generateId() {
+  if (typeof crypto !== "undefined" && crypto.randomUUID) {
+    return crypto.randomUUID();
+  }
+
+  return `${Date.now()}-${Math.random().toString(36).substring(2, 15)}`;
+}
+
 type Message = {
   id: string;
   role: "user" | "assistant";
@@ -62,8 +70,10 @@ export default function App() {
 
     const question = input;
 
-    const userId = crypto.randomUUID();
-    const assistantId = crypto.randomUUID();
+    // const userId = crypto.randomUUID();
+    // const assistantId = crypto.randomUUID();
+    const userId = generateId();
+    const assistantId = generateId();
 
     const userMessage: Message = {
       id: userId,

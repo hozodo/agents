@@ -9,6 +9,7 @@ from pydantic import BaseModel
 from pypdf import PdfReader
 from fastapi.responses import StreamingResponse
 import json
+import shutil
 
 from langchain_chroma import Chroma
 from langchain_ollama import ChatOllama
@@ -25,6 +26,9 @@ OLLAMA_URL = "http://127.0.0.1:11434"
 
 DOCS_FOLDER = "docs"
 PERSIST_DIR = "chroma_db"
+
+if os.path.exists(PERSIST_DIR):
+    shutil.rmtree(PERSIST_DIR)
 
 app = FastAPI()
 app.add_middleware(
@@ -189,8 +193,10 @@ retriever = db.as_retriever(
 # LLM
 # ---------------------------------
 
+llm_list = ['phi4-mini','gemma3','mistral','llama3.2','qwen2.5']
+
 llm = ChatOllama(
-    model="phi4-mini",
+    model=llm_list[1],
     base_url=OLLAMA_URL,
     temperature=0
 )
