@@ -8,15 +8,22 @@ module.exports = {
       args: "-m uvicorn backend_v2:app",
       interpreter: "none",
     },
-     {
+        {
       name: "frontend",
-      cwd: path.join(__dirname, "frontend", "know-repo"),
-      script: "node",
-      args: "node_modules/react-scripts/bin/react-scripts.js start",
-      interpreter: "none",
+      cwd: path.join(__dirname, "deployment"),
+      script: "know_agent_app.js",
+      instances: 1,
+      autorestart: true,
+      watch: false,
+      max_memory_restart: "1G",
+      exec_mode: "cluster",
       env: {
-        PORT: "3002"
-      }
+        NODE_ENV: "development",
+      },
+      env_production: {
+        NODE_ENV: "production",
+      },
     },
+
   ],
 };
